@@ -1,3 +1,39 @@
+## Tic Tac Toe Game
+
+A simple Tic Tac Toe game built with React.
+
+# Features
+-Two-player gameplay
+-Interactive game board
+-Winner detection
+-Draw detection
+-Restart game functionality
+-Responsive design
+# Technologies Used
+-React
+-JavaScript
+-CSS
+# tic-tac-toe/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+└── README.md
+# How to Play
+-Player X starts first.
+-Players take turns selecting empty cells.
+-The first player to get three marks in a row wins.
+-If all cells are filled without a winner, the game ends in a draw.
+# Future Improvements
+-Add score tracking
+-Add sound effects
+-Add animations
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
